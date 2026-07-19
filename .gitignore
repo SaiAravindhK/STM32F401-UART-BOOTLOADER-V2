@@ -1,0 +1,16 @@
+# STM32CubeIDE Build Folders
+**/Debug/
+**/Release/
+
+# Compiled Object and Linking Files
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.list
+*.cyclo
+
+# OS specific garbage
+.DS_Store
+Thumbs.db
